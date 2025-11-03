@@ -1,0 +1,9 @@
+1. Captures video from your webcam.
+
+2. Detects facial landmarks using MediaPipe.
+
+3. Crops the face region and sends it to DeepFace for emotion analysis.
+
+4. Keeps a short-term buffer of recent emotions to smooth fluctuations.
+
+5. Plays a corresponding local .mp3 file when emotion changes.
