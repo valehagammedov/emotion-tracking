@@ -1,0 +1,5 @@
+Library	                        Purpose
+opencv-python              	Used for accessing the webcam, processing frames, and displaying results on screen.
+mediapipe                	Detects facial landmarks and tracks the face in real time (FaceMesh).
+deepface                	Analyzes the detected face and identifies the dominant emotion.
+numpy                        	Used for mathematical operations and handling image arrays.
